@@ -1,0 +1,14 @@
+C:\Users\kacpe\source\repos\PRISONBREAK\PRISONBREAK\bin\Debug\net8.0\PRISONBREAK.exe
+C:\Users\kacpe\source\repos\PRISONBREAK\PRISONBREAK\bin\Debug\net8.0\PRISONBREAK.deps.json
+C:\Users\kacpe\source\repos\PRISONBREAK\PRISONBREAK\bin\Debug\net8.0\PRISONBREAK.runtimeconfig.json
+C:\Users\kacpe\source\repos\PRISONBREAK\PRISONBREAK\bin\Debug\net8.0\PRISONBREAK.dll
+C:\Users\kacpe\source\repos\PRISONBREAK\PRISONBREAK\bin\Debug\net8.0\PRISONBREAK.pdb
+C:\Users\kacpe\source\repos\PRISONBREAK\PRISONBREAK\obj\Debug\net8.0\PRISONBREAK.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kacpe\source\repos\PRISONBREAK\PRISONBREAK\obj\Debug\net8.0\PRISONBREAK.AssemblyInfoInputs.cache
+C:\Users\kacpe\source\repos\PRISONBREAK\PRISONBREAK\obj\Debug\net8.0\PRISONBREAK.AssemblyInfo.cs
+C:\Users\kacpe\source\repos\PRISONBREAK\PRISONBREAK\obj\Debug\net8.0\PRISONBREAK.csproj.CoreCompileInputs.cache
+C:\Users\kacpe\source\repos\PRISONBREAK\PRISONBREAK\obj\Debug\net8.0\PRISONBREAK.dll
+C:\Users\kacpe\source\repos\PRISONBREAK\PRISONBREAK\obj\Debug\net8.0\refint\PRISONBREAK.dll
+C:\Users\kacpe\source\repos\PRISONBREAK\PRISONBREAK\obj\Debug\net8.0\PRISONBREAK.pdb
+C:\Users\kacpe\source\repos\PRISONBREAK\PRISONBREAK\obj\Debug\net8.0\PRISONBREAK.genruntimeconfig.cache
+C:\Users\kacpe\source\repos\PRISONBREAK\PRISONBREAK\obj\Debug\net8.0\ref\PRISONBREAK.dll
